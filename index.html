@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Myself</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top scroll progress / loading bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <main class="container">
+    <header class="hero reveal">
+      <div class="status-pill">● AI-Powered Web Dev Student</div>
+      <h1>About Myself</h1>
+      <p class="subtitle">
+        Sharing my journey through my first and second web development classes.
+      </p>
+
+      <!-- Profile picture with glowing rolling ring & orbiting ball -->
+      <div class="avatar-wrapper">
+        <div class="orbit-ring">
+          <span class="orbit-ball"></span>
+        </div>
+        <!-- Replace "my-photo.jpg" with your exact photo filename -->
+        <img src="emmamicrotech.png" alt="My Picture" class="profile-pic" />
+      </div>
+    </header>
+
+    <section class="experience">
+      <h2 class="section-title reveal">My Class Experience</h2>
+
+      <article class="card reveal">
+        <span class="step-num">01</span>
+        <h3>1st Class</h3>
+        <p>
+          In my first class, we explored networking and how information travels
+          across connected devices from one place to another. We broke down how
+          <strong>IP addresses</strong> act like digital street addresses so data
+          knows where to go, how the <strong>Domain Name System (DNS)</strong>
+          translates human-friendly website names into those addresses behind
+          the scenes, and how <strong>TCP</strong> keeps data organized and
+          reliable as it moves across the network. Seeing how all those moving
+          parts work together to make the web possible made my very first class
+          unforgettable.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <span class="step-num">02</span>
+        <h3>2nd Class</h3>
+        <p>
+          In my second class, we dove straight into <strong>HTML</strong>, the
+          building blocks of every web page. We explored how a document is
+          structured with the <strong>&lt;head&gt;</strong> and
+          <strong>&lt;body&gt;</strong> sections, learned how different
+          <strong>elements</strong> work together—including inline elements—and
+          put it all into action with an amazing hands-on practical. Getting to
+          actually write the code and see my own webpage come to life on the
+          screen made everything click and got me even more excited to build.
+        </p>
+      </article>
+    </section>
+
+    <footer class="social reveal">
+      <p class="footer-note">Connect with me</p>
+      <!-- Replace href with your real social media link -->
+      <a
+        href="https://github.com/RnD100-Super"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-btn"
+      >
+        Visit My Social Profile ↗
+      </a>
+    </footer>
+  </main>
+
+  <!-- Floating scroll-to-top ball -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
